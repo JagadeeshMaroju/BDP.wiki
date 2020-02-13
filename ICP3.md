@@ -15,6 +15,7 @@ This icp is running hadoop map reduce program on matrix multiplication.
    hadoop fs -mkdir inputMatrix
 
 8. Move the M.txt and N.txt into hdfs directory inputMatrix using following commands :
+
    hadoop fs -put /home/cloudera/Desktop/M.txt inputMatrix/
    hadoop fs -put /home/cloudera/Desktop/N.txt inputMatrix/
 
