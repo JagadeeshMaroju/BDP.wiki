@@ -1,8 +1,8 @@
-Introduction:
+## Introduction:
 
 This icp is running hadoop map reduce program on matrix multiplication.
 
-Procedure : 
+## Procedure : 
 
 1. Take two input files M.txt(matrix of order 2*2) and N.txt(matrix of order 2*2).
 2. Create a java project called "MatrixProgram" and add required hadoop jars.
