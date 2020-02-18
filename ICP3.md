@@ -23,3 +23,5 @@ This icp is running hadoop map reduce program on matrix multiplication.
 
   hadoop jar /home/cloudera/MatrixMultiplication.jar MatrixMultiply inputMatrix outputMatrix
 
+
+![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_3/Documentation/matrix%20log.png)
