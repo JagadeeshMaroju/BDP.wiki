@@ -13,3 +13,8 @@ hadoop fs -tail user/hadoop/shakespeare
 ### ## **read top lines using head command:**
 
 hadoop fs -cat user/hadoop/shakespeare | head
+
+
+Hive visualization:
+
+![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_1/Hue%20visualization.png)
