@@ -58,4 +58,69 @@ Procedure to solve:
   select * from olympicnew where sport='Shooting' order by country group by year;
 
 
+Question 3:
+
+i. Create 3 tables called movies, ratings and users. Load the data into tables.
+
+Procedure :
+
+1. Create a table called moviesnew using below command:
+
+  create table moviesnew(id int, title string,genre string)
+    > row format delimited
+    > fields terminated by ','
+    > stored as textfile;
+
+2. Load the movies.csv file data into moviesnew table:
+
+  load data local inpath '/home/cloudera/Downloads/movies.csv' into table moviesnew
+
+3. Create a table with name ratings using below command:
+
+ create table ratings(userid int,id int,rating int,timestamp string)
+> row format delimited
+    > fields terminated by ','
+    > stored as textfile;
+
+4. Load the ratings.csv file data into ratings table:
+
+  load data local inpath '/home/cloudera/Downloads/ratings.csv' into table ratings
+
+5. Create a table with name users using below command:
+
+  create table users(userid int,gender string,id int,ratingsgiven int,zip string)
+    > row format delimited
+    > fields terminated by ','
+    > stored as textfile;
+
+6. Load users.txt file data into users table using below command:
+
+ load data local inpath '/home/cloudera/Downloads/users.txt' into table users;
+
+
+ii. List all movies with genre of movie is “Action” and “Drama”
+
+Procedure:
+
+1 . Run the below query to find out the movies belongs to both Action and Drama genre:
+
+    select * from moviesnew where genre like '%Drama%' and genre like '%Action%';
+
+iii. List movie ids of all movies with rating equal to 5.
+
+Proceudre:
+
+1. Run the below query to find out movie ids with ratings equals to 5:
+  
+  select m.id,r.rating from moviesnew m join ratings r on (m.id=r.id) where r.rating = 5.0;
+
+iii. Find top 11 average rated "Action" movies with descending order of rating.
+
+Procedure:
+
+1. Run the below query:
+
+ select m.title,avg(r.rating) as x from moviesnew m join ratings r on (m.id=r.id) where m.genre like '%Action%' group by m.title order by x desc limit 11;
+
+
    
