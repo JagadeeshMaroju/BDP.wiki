@@ -34,4 +34,28 @@ load data local inpath‘/home/cloudera/Downloads/petrol.txt’  into table petr
 
  select distributer_id,year,(vol_IN-vol_OUT) as difference from petrol where (vol_IN-vol_OUT)>300;
 
+
+Question 2:
+
+Which country got medals for Shooting, year wise classification in olympics table:
+
+Procedure to solve:
+
+1. Create a table called olympicsnew using below command:
+
+ create table olympicnew(atheleteSTRING,ageINT,countrySTRING,yearSTRING,closingSTRING,sportSTRING,goldINT,silverINT,bronzeINT,totalINT) row format delimited fields terminated by ‘\t’ stored as textfile;
+
+2. Load the olympics.txt file data into olympicsnew table using following command:
+
+ load data local inpath‘/home/acadgild/Downloads/olympic_data.csv’ into table olympic;
+
+3. Check if the data has loaded properly or not using below command:
+
+ select * from olympicsnew;
+
+4. Now to find out which country got models for shooting year wise classification, run the below query:
+
+  select * from olympicnew where sport='Shooting' order by country group by year;
+
+
    
