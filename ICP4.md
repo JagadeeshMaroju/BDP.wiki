@@ -17,6 +17,8 @@ Procedure to solve:
 
    use hivedb;
 
+![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_4/Documentation/ICP_1_1_1.png)
+
 4. Now create a table called petrol using the below command:
 
   create table petrol (distributer_idSTRING,distributer_nameSTRING,amt_INSTRING,amy_OUTSTRING,vol_ININT,vol_OUTINT,yearINT)  row  format delimited fields terminated by ‘,’ stored as textfile;
@@ -29,15 +31,19 @@ load data local inpath‘/home/cloudera/Downloads/petrol.txt’  into table petr
 
  select * from petrol;
 
+![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_4/Documentation/ICP_1_1_2.png)
+
 7. To find out distributors who have this difference, along with the year and the difference greater than 300 which they have in that year,  
    execute below query:
 
  select distributer_id,year,(vol_IN-vol_OUT) as difference from petrol where (vol_IN-vol_OUT)>300;
 
+![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_4/Documentation/ICP_1_1_3.png)
+
 
 Question 2:
 
-Which country got medals for Shooting, year wise classification in olympics table:
+Which country got medals for Shooting, year wise classification in olympicsnew table:
 
 Procedure to solve:
 
@@ -49,13 +55,17 @@ Procedure to solve:
 
  load data local inpath‘/home/acadgild/Downloads/olympic_data.csv’ into table olympic;
 
+![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_4/Documentation/ICP_2_1.png)
+
 3. Check if the data has loaded properly or not using below command:
 
  select * from olympicsnew;
 
 4. Now to find out which country got models for shooting year wise classification, run the below query:
 
-  select * from olympicnew where sport='Shooting' order by country group by year;
+  select * from olympicnew where sport='Shooting' order by country group by year limit 10;
+
+![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_4/Documentation/ICP_2_2.png)
 
 
 Question 3:
@@ -97,6 +107,8 @@ Procedure :
 
  load data local inpath '/home/cloudera/Downloads/users.txt' into table users;
 
+![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_4/Documentation/ICP_3_1_image.png)
+
 
 ii. List all movies with genre of movie is “Action” and “Drama”
 
@@ -106,6 +118,8 @@ Procedure:
 
     select * from moviesnew where genre like '%Drama%' and genre like '%Action%';
 
+![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_4/Documentation/ICP_3_2_image.png)
+
 iii. List movie ids of all movies with rating equal to 5.
 
 Proceudre:
@@ -113,6 +127,8 @@ Proceudre:
 1. Run the below query to find out movie ids with ratings equals to 5:
   
   select m.id,r.rating from moviesnew m join ratings r on (m.id=r.id) where r.rating = 5.0;
+
+![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_4/Documentation/ICP_3_3_image.png)
 
 iii. Find top 11 average rated "Action" movies with descending order of rating.
 
@@ -122,5 +138,6 @@ Procedure:
 
  select m.title,avg(r.rating) as x from moviesnew m join ratings r on (m.id=r.id) where m.genre like '%Action%' group by m.title order by x desc limit 11;
 
+![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_4/Documentation/ICP_3_4_image.png)
 
    
