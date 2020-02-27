@@ -1,0 +1,40 @@
+Introduction:
+
+This ICP is about working on sqoop import and export between HDFS and RDBMS.
+
+
+Question 1:
+
+Use Sqoop to import and export mySQL Tables to HDFS.
+
+Solution steps:
+
+1. Start the MySQL service with the below command
+
+      sudo service mysqlId start
+
+2. Enter MySQL shell by using following command
+
+      mysql -u root - pcloudera
+
+3. Create a new databasename icp5 in mysql using the below command
+
+    create database icp5;
+
+4. Now to create a table in icp5 database we need to use the same database with the below command
+
+      use icp5;
+
+5. Now create a table called "sample" with two columns "st_id" and "st_name" and st_id as primary key using below command
+
+     create table sample(st_id INT NOT NULL AUTO_INCREMENT, st_name varchar(10), primary key(st_id));
+
+6. Now insert values in the newly created table sample using below commands
+
+    insert into sample values(1, 'Jagadheesh');
+
+    insert into sample values(2, 'Sai Prasad');
+
+7. To check whether values have been inserted properly use select command as follows
+
+   select * from sample;
