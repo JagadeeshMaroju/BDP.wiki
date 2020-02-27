@@ -38,3 +38,12 @@ Solution steps:
 7. To check whether values have been inserted properly use select command as follows
 
    select * from sample;
+
+8. exit from mysql using below command 
+
+     exit;
+
+9. Now to import sample table data to HDFS, use the below command
+
+   sqoop import --connect jdbc:mysql://localhost/icp5 --username root --password cloudera --table sample;
+
