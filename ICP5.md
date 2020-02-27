@@ -47,3 +47,14 @@ Solution steps:
 
    sqoop import --connect jdbc:mysql://localhost/icp5 --username root --password cloudera --table sample;
 
+10. Now to export data from HDFS(we will use the same data which has been imported to hdfs in the previous step) to RDBMS,
+       create a new table called "student" in enter into mysql using the steps 1 and 2 then run the below command
+
+      create table student(id int, name varchar(10));
+
+11. Now export data from hdfs to the mysql table "student" using below command
+
+      sqoop export --connect jdbc:mysql://localhost/icp5 --username root --password cloudera --table student --export-dir /user/cloudera/sample/part-m-00000
+
+   
+     
