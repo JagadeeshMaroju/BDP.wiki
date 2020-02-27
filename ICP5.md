@@ -56,5 +56,31 @@ Solution steps:
 
       sqoop export --connect jdbc:mysql://localhost/icp5 --username root --password cloudera --table student --export-dir /user/cloudera/sample/part-m-00000
 
+Question 2:
+
+Solution steps:
+
+1. Create a table called moviesnew using below command:
+
+      create table moviesnew(id int, title string,genre string) >
+        row format delimited > 
+        fields terminated by ',' >
+        stored as textfile;
+
+2. Load the movies.csv file data into moviesnew table:
+
+      load data local inpath '/home/cloudera/Downloads/movies.csv' into table moviesnew
+
+3. Enter into mysql and create table called "moviesnew" using below command
+
+     create table moviesnew(id int, title varchar(100), genre varchar(100))
+
+4. Now export movies data from hdfs to rdbms using below command
+
+    sqoop export --connect jdbc:mysql://localhost/icp5 --username root --password cloudera --table moviesnew --export-dir /user/hive/warehouse/hivedb.db/moviesnew/movies.csv
+
+Question 3:
+
+w
    
      
