@@ -43,3 +43,20 @@ Input Matrix N:
 Output:
 
 ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_3/Documentation/Output.png)
+
+
+Alogorithm:
+
+1. First the map function takes the 2 input matrices as input M,N and it takes line by line then splits with ','
+
+2. Loops through the each value of input matrix M till the second matrix column value and sets the output key with input value along with the value of k.
+
+3. And sets output value with M along with the input indices value
+
+4. This loop repeats to the every value and for N matrix.
+
+5. Now reducer takes the mapper output as input and puts the values of M and N into the corresponding hashA and hashB hashmaps.
+
+6. Then again it loops through the each value until the size of matrix N, check for each index value and multiplies and add it to the result throughout the loop. 
+
+7. If any index value is not there, it simply makes it as zero.
