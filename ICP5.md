@@ -81,6 +81,26 @@ Solution steps:
 
 Question 3:
 
-w
-   
+word count on moviesnew table in hive
+
+Solution steps:
+
+1. To run word count on moviesnew table in hive,
+
+  concat columns with ',' separated then so the word count by splitting the file with ',' separated. see the below command
+
+  
+     CREATE TABLE word_count_movies_updated AS
+      > SELECT word, count(1) AS count FROM
+      > (SELECT explode(split(concat_ws(',',cast(id as string),title,genre),',')) AS word FROM moviesnew) w
+      > GROUP BY word
+      > ORDER BY word;
+
+2. To get the statistics of a hive table, run the below command in hive
+
+   analyze table moviesnew compute statistics;
+
+3. For identifying pattern run the below query in hive
+
+   select title from moviesnew where title like '%1995%'
      
