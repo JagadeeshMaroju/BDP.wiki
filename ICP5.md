@@ -39,6 +39,8 @@ Solution steps:
 
    select * from sample;
 
+![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_5/create_table_sample_mysql.png)
+
 8. exit from mysql using below command 
 
      exit;
@@ -47,14 +49,24 @@ Solution steps:
 
    sqoop import --connect jdbc:mysql://localhost/icp5 --username root --password cloudera --table sample;
 
+![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_5/import_sample_table_query.png)
+
+![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_5/import_sample_table_output.png)
+
 10. Now to export data from HDFS(we will use the same data which has been imported to hdfs in the previous step) to RDBMS,
        create a new table called "student" in enter into mysql using the steps 1 and 2 then run the below command
 
       create table student(id int, name varchar(10));
 
+![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_5/create_table_student.png)
+
 11. Now export data from hdfs to the mysql table "student" using below command
 
       sqoop export --connect jdbc:mysql://localhost/icp5 --username root --password cloudera --table student --export-dir /user/cloudera/sample/part-m-00000
+
+![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_5/export_student.png)
+
+![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_5/export_student_table_output.png)
 
 Question 2:
 
@@ -71,13 +83,19 @@ Solution steps:
 
       load data local inpath '/home/cloudera/Downloads/movies.csv' into table moviesnew
 
+![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_4/Documentation/ICP_3_1_image.png)   
+
 3. Enter into mysql and create table called "moviesnew" using below command
 
      create table moviesnew(id int, title varchar(100), genre varchar(100))
 
+   ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_5/create_moviesnew_table_mysql.png)
+
 4. Now export movies data from hdfs to rdbms using below command
 
     sqoop export --connect jdbc:mysql://localhost/icp5 --username root --password cloudera --table moviesnew --export-dir /user/hive/warehouse/hivedb.db/moviesnew/movies.csv
+
+   ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_5/export_moviesnew_mysql_output.png)
 
 Question 3:
 
@@ -96,11 +114,19 @@ Solution steps:
       > GROUP BY word
       > ORDER BY word;
 
+![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_5/hive_word_count_query.png)
+
+![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_5/hive_wordcount_output.png)
+
 2. To get the statistics of a hive table, run the below command in hive
 
    analyze table moviesnew compute statistics;
 
+![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_5/hive_statistics.png)
+
 3. For identifying pattern run the below query in hive
 
    select title from moviesnew where title like '%1995%'
+
+![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_5/pattern_hive.png)
      
