@@ -20,4 +20,23 @@ Question 1:
 
  solrctl collection --create films
 
+4. Now open solr and see for the newly created collection as shown below.
+
+
+5. Now click on document and copy movies dataset data and click on submit document.
+
+6. Execute below queries in the field q 
+
+  i.name:Dirty
+
+  ii.name:"Black" AND directed_by:"Sanjay Leela Bhansali"
+
+  iii. name:Dirty*
+
+  iv.name:"Dirty"~9
+
+  v. (name:Dirty OR name:Deed)^1.5 (genre:Black OR genre:Drama)
+
+  vi. name:"Dirty Deeds"
+
  
