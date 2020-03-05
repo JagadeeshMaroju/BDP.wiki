@@ -9,11 +9,11 @@ Question 1:
 
 1. Genarate an instance directory using below command:
 
-  solrctl instancedir--generate /tmp/files
+  solrctl instancedir --generate /tmp/files
 
 2. Create instance directory in /tmp/films
 
-  solrctl instancedir--create films /tmp/films
+  solrctl instancedir --create films /tmp/films
 
 
 3. Create collection called "films" 
@@ -59,11 +59,11 @@ Question 2:
 
 1. Genarate an instance directory using below command:
 
-  solrctl instancedir--generate /books/book_dir
+  solrctl instancedir --generate /books/book_dir
 
 2. Create instance directory in /tmp/films
 
-  solrctl instancedir--create books /books/book_dir
+  solrctl instancedir --create books_collection /tmp/films
 
 
 3. Create collection called "films" 
