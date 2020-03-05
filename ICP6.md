@@ -77,6 +77,8 @@ Question 2:
   i. To restrict number of records put the 2 value in rows field
    In row field 2
 
+   ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_6/Documentation/Books_Query1.png)
+
   ii. In q field 
    
    genre_s:scifi
@@ -84,7 +86,8 @@ Question 2:
    In fl field
 
   cat,price_c,author_s
-
+  
+  ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_6/Documentation/Books_Query2.png)
 
   iii. In q field put  *:*
  
@@ -94,11 +97,16 @@ Question 2:
   
   In facet_field put author
 
+  ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_6/Documentation/Books_Query3.png)
+
 
    iv. In q field put author:"George R.R. Martin" AND inStock:"true"
 
   In wt field change dropdown to csv
 
+  ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_6/Documentation/Books_Query4.png)
+
    v. In q field put price:[5.99 TO 6.99] 
 
+  ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_6/Documentation/Books_Query5.png)
  
