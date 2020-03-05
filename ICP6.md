@@ -66,7 +66,7 @@ Question 2:
   solrctl instancedir --create books_collection /tmp/films
 
 
-3. Create collection called "films" 
+3. Create collection called "books_collection" 
 
  solrctl collection --create books_collection
 
