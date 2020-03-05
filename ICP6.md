@@ -20,24 +20,39 @@ Question 1:
 
  solrctl collection --create films
 
-4. Now open solr and see for the newly created collection as shown below.
+![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_6/Documentation/Create_Movies_Collection.png)
 
+4. Now open solr and see for the newly created collection.
 
 5. Now click on document and copy movies dataset data and click on submit document.
+
+![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_6/Documentation/Document_Upload.png)
 
 6. Execute below queries in the field q 
 
   i.name:Dirty
 
+   ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_6/Documentation/Movies_Query1.png)
+  
   ii.name:"Black" AND directed_by:"Sanjay Leela Bhansali"
+
+   ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_6/Documentation/Movies_Query2.png)
 
   iii. name:Dirty*
 
+   ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_6/Documentation/Movies_Query3.png)
+
   iv.name:"Dirty"~9
+
+   ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_6/Documentation/Movies_Query4.png)    
 
   v. (name:Dirty OR name:Deed)^1.5 (genre:Black OR genre:Drama)
 
+   ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_6/Documentation/Movies_Query5.png)
+
   vi. name:"Dirty Deeds"
+
+   ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_6/Documentation/Movies_Query6.png)
 
 
 Question 2:
