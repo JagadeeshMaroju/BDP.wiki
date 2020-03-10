@@ -34,11 +34,15 @@ Execute the below query:
 
  select * from emp1; 
 
+  ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_7/Documentation/query%201.png)  
+
 Question 2:
 
 Execute the below query:
 
  select lastname,salary from emp1 where jobtitle='manager' allow filtering;  
+
+  ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_7/Documentation/query%202.png)
 
 Question 3:
 
@@ -46,6 +50,7 @@ Run below query:
 
 select name,jobtitle,salary from emp1 where hiredate='1999-06-11';   
 
+  ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_7/Documentation/query%203.png)
 
 Question 4:
 
@@ -53,9 +58,13 @@ Run below query:
 
 select lastname,salary from emp1; 
 
+ ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_7/Documentation/query%204.png)
+
 Question 5:
 
 select lastname,salary,managerid from emp1 where salary=45000 allow filtering; 
+
+  ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_7/Documentation/query%205.png)
 
 
 Bonus question:
@@ -76,7 +85,7 @@ Now run the below query:
 
 select len(lastname) from emp1 where lastname like 'G%';
 
-Run below query:
+ ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_7/Documentation/bonus.png)
 
 
 
