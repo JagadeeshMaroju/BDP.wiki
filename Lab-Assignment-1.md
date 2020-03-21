@@ -5,9 +5,13 @@ This Lab assignment is about finding the mutual friends of a persons in facebook
 ### Solution:
 
 1 . The given data set is in the format 
-* A:B,C,D
-* B:A,C,D,E
-* C: A,B,D,E
+A:B,C,D
+B:A,C,D,E
+C:A,B,D,E 
+D:A,B,C,E
+E:B,C,D
+
+
 In mapper, first split with tab to get the friends of A then the first one will be (A:B,C,D), now split the each array with ':' then store the person(A) in a key string and his/her friends into an array. Now split the second array(B,C,D) with ',' and store them into the output. This procedure goes till the last set of data set using for loop to generate the key,value pairs. 
 
  The above procedure will keep on continue till the last person of the dataset.
