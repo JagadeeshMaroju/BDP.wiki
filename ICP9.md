@@ -40,6 +40,8 @@ The above input as a graph is
    |     |
    9-----8       
 
+ That means 1 has a path with 7 and 9, 7 has a path with 1 and 8, 8 has path with 7 and 9 also 9 has path with 1 and 8.
+
 
 
 
