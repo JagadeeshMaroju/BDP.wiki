@@ -43,6 +43,20 @@ The above input as a graph is
  That means 1 has a path with 7 and 9, 7 has a path with 1 and 8, 8 has path with 7 and 9 also 9 has path with 1 and 8.
 
 
+Code explanation:
+
+1. Passed input graph and a start vertex 1 to a method named DFS.
+2. In the DFS method, one more method will get called DFS0 with the start vertex 1 and the List visited(on the first call 
+   visited value will be null). 
+3. In this method,it will check for the vertex visited and if it is visited it will get the next neighbor vertex which is 
+   not visited.
+4. The same DFS0 will be called(recursive function) for all the vertex and get the final list with all the values.
+5. Finally the method output will be reversed which is the required output.
+
+Output:
+
+![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_9/Documentation/Depth%20First.png)
+
 
 
 
