@@ -20,3 +20,10 @@ Output:
 
 ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_9/Documentation/Merge%20sort.png)
 
+
+Question 2:
+
+Depth First search:
+
+
+
