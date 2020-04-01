@@ -1,6 +1,6 @@
 Introduction:
 
-This ICP is about continuation of spark with implementation of merge sort and depth first sort.
+This ICP is continuation of spark with implementation of merge sort and depth first sort.
 
 QUesion 1:
 
@@ -24,6 +24,23 @@ Output:
 Question 2:
 
 Depth First search:
+
+The depth-first search algorithm allows us to determine whether two nodes, node x and node y, have a path between them. The DFS algorithm does this by looking at all of the children of the starting node, node x, until it reaches node y. It does this by recursively taking the same steps, again and again, in order to determine if such a path between two nodes even exists.
+
+
+Code explanation:
+
+Input taken
+
+1 -> List(7,9), 7 -> List(1,8),8 -> List(7,9), 9 -> List(1,8)
+
+The above input as a graph is
+
+   1-----7
+   |     |
+   9-----8       
+
+
 
 
 
