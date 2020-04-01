@@ -12,6 +12,7 @@ Code explanation:
 2. The mergeSort method takes the middle index number by dividing the input list length with 2.
 3. If the middle number is zero then it returns the same input list.
 4. If the middle number is not zero, it splits the the input list exactly at the middle number.
-5. After split, the input list will become two lists namely left,right and the mergeSort method will be again called with the 
-   two split lists a
+5. After split, the input list will become two lists namely left,right and the mergeSort method will be again called with the two split lists and this this process goes on till the elements in array becomes one(recursive function).
+
+6. After that, a method with the name "merge" will be called where it checks for the each number with the greater or lesser with other number and then merge into a single list.
 
