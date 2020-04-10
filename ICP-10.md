@@ -28,6 +28,8 @@ df = spark.read.csv(r"C:\Users\jagad\Downloads\survey.csv",header=True)
 3. Check for Duplicate records in the dataset.
 
   print(df.dropDuplicates().count())
+
+
 df.createOrReplaceTempView("Survey")
 df.groupBy(df.columns)\
     .count()\
