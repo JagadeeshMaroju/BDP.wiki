@@ -30,7 +30,6 @@ df = spark.read.csv(r"C:\Users\jagad\Downloads\survey.csv",header=True)
   print(df.dropDuplicates().count())
 
 
-df.createOrReplaceTempView("Survey")
 df.groupBy(df.columns)\
     .count()\
     .where(f.col('count') > 1)\
