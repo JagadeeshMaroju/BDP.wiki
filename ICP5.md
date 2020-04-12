@@ -11,7 +11,7 @@ Solution steps:
 
 1. Start the MySQL service with the below command
 
-      sudo service mysqlId start
+      sudo service mysqld start
 
 2. Enter MySQL shell by using following command
 
