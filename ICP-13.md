@@ -57,3 +57,14 @@ Save graphs generated to a file.
 
 ## Question 1:
 Apply Label Propagation Algorithm
+
+ Label Propagation Algorithm
+
+  ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_13/Documentation/Label%20Propogation.PNG)
+
+## Question 2:
+Apply BFS algorithm
+ 
+  BFS algorithm
+
+ ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_13/Documentation/BFS.PNG)
