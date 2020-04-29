@@ -13,7 +13,7 @@ Imported the given data set into csv file and created data frame.
 
    Then created vertices and edges from the imported data frames to create the graph.
 
-     ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_13/Documentation/Vertices.PNG)
+    ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_13/Documentation/Vertices.PNG)
 
      ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_13/Documentation/Edges.PNG)
 
