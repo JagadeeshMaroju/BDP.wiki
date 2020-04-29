@@ -12,12 +12,11 @@ Imported the given data set into csv file and created data frame.
   ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_13/Documentation/DF%20Creation.PNG)
 
    Then created vertices and edges from the imported data frames to create the graph.
+  ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_13/Documentation/Vertices.PNG)
 
-    ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_13/Documentation/Vertices.PNG)
+  ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_13/Documentation/Edges.PNG)
 
-     ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_13/Documentation/Edges.PNG)
-
-     ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_13/Documentation/Graph%20Creation.PNG)
+  ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_13/Documentation/Graph%20Creation.PNG)
 
 
 ## Question 2:
