@@ -25,7 +25,7 @@ Imported the given data set into csv file and created data frame.
  
    Triangle count on the created graph.
 
-    ![](https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_13/Documentation/Traingle%20Count.PNG)
+![   https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_13/Documentation/Traingle%20Count.PNG](   https://github.com/JagadeeshMaroju/BDP/blob/master/ICP_13/Documentation/Traingle%20Count.PNG)
 
 ## Question 3:
 Find Shortest Paths w.r.t. Landmarks
